@@ -1,0 +1,70 @@
+{
+  "season": "2026-27",
+  "gw": 14,
+  "strategy": "model",
+  "recorded_at": "2026-12-02T13:52:59.198885+00:00",
+  "deadline": "2026-12-05T11:00:00Z",
+  "squad": [
+    597,
+    656,
+    356,
+    87,
+    366,
+    154,
+    336,
+    40,
+    411,
+    166,
+    170,
+    88,
+    332,
+    124,
+    572
+  ],
+  "starting": [
+    597,
+    656,
+    356,
+    87,
+    366,
+    154,
+    336,
+    40,
+    411,
+    166,
+    170
+  ],
+  "bench": [
+    88,
+    332,
+    124,
+    572
+  ],
+  "captain": 411,
+  "vice": 656,
+  "expected_points": 46.99,
+  "transfers_in": [
+    656
+  ],
+  "transfers_out": [
+    279
+  ],
+  "transfer_hit": 0,
+  "names": {
+    "597": "Suzuki",
+    "656": "Mfuni",
+    "356": "Virgil",
+    "87": "Ajer",
+    "366": "Wirtz",
+    "154": "Palmer",
+    "336": "Okafor",
+    "40": "Rogers",
+    "411": "Haaland",
+    "166": "N.Jackson",
+    "170": "Emegha",
+    "88": "Kayode",
+    "332": "Justin",
+    "124": "Gro\u00df",
+    "572": "Tzolakis"
+  }
+}

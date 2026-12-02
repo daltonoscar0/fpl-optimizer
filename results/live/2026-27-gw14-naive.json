@@ -1,0 +1,70 @@
+{
+  "season": "2026-27",
+  "gw": 14,
+  "strategy": "naive",
+  "recorded_at": "2026-12-02T13:52:59.300387+00:00",
+  "deadline": "2026-12-05T11:00:00Z",
+  "squad": [
+    385,
+    115,
+    504,
+    330,
+    334,
+    68,
+    124,
+    366,
+    411,
+    79,
+    379,
+    183,
+    572,
+    60,
+    86
+  ],
+  "starting": [
+    385,
+    115,
+    504,
+    330,
+    334,
+    68,
+    124,
+    366,
+    411,
+    79,
+    379
+  ],
+  "bench": [
+    183,
+    572,
+    60,
+    86
+  ],
+  "captain": 411,
+  "vice": 115,
+  "expected_points": 148.018,
+  "transfers_in": [
+    183
+  ],
+  "transfers_out": [
+    286
+  ],
+  "transfer_hit": 0,
+  "names": {
+    "385": "Trafford",
+    "115": "De Cuyper",
+    "504": "Vuskovic",
+    "330": "Bogle",
+    "334": "Muharemovi\u0107",
+    "68": "Tavernier",
+    "124": "Gro\u00df",
+    "366": "Wirtz",
+    "411": "Haaland",
+    "79": "Evanilson",
+    "379": "Isak",
+    "183": "Rudoni",
+    "572": "Tzolakis",
+    "60": "Hill",
+    "86": "Lewis-Potter"
+  }
+}
