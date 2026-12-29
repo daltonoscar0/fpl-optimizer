@@ -1,0 +1,70 @@
+{
+  "season": "2026-27",
+  "gw": 19,
+  "strategy": "model",
+  "recorded_at": "2026-12-29T22:16:29.517255+00:00",
+  "deadline": "2027-01-01T18:30:00Z",
+  "squad": [
+    572,
+    598,
+    332,
+    36,
+    449,
+    124,
+    366,
+    154,
+    40,
+    411,
+    346,
+    597,
+    656,
+    210,
+    170
+  ],
+  "starting": [
+    572,
+    598,
+    332,
+    36,
+    449,
+    124,
+    366,
+    154,
+    40,
+    411,
+    346
+  ],
+  "bench": [
+    597,
+    656,
+    210,
+    170
+  ],
+  "captain": 411,
+  "vice": 346,
+  "expected_points": 66.48,
+  "transfers_in": [
+    598
+  ],
+  "transfers_out": [
+    88
+  ],
+  "transfer_hit": 0,
+  "names": {
+    "572": "Tzolakis",
+    "598": "Elvedi",
+    "332": "Justin",
+    "36": "Maatsen",
+    "449": "Hall",
+    "124": "Gro\u00df",
+    "366": "Wirtz",
+    "154": "Palmer",
+    "40": "Rogers",
+    "411": "Haaland",
+    "346": "Calvert-Lewin",
+    "597": "Suzuki",
+    "656": "Mfuni",
+    "210": "Wharton",
+    "170": "Emegha"
+  }
+}
