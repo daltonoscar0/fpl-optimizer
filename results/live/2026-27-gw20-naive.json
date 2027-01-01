@@ -1,0 +1,70 @@
+{
+  "season": "2026-27",
+  "gw": 20,
+  "strategy": "naive",
+  "recorded_at": "2027-01-01T22:12:37.582763+00:00",
+  "deadline": "2027-01-05T18:00:00Z",
+  "squad": [
+    385,
+    115,
+    504,
+    330,
+    334,
+    453,
+    124,
+    366,
+    411,
+    166,
+    79,
+    572,
+    566,
+    183,
+    286
+  ],
+  "starting": [
+    385,
+    115,
+    504,
+    330,
+    334,
+    453,
+    124,
+    366,
+    411,
+    166,
+    79
+  ],
+  "bench": [
+    572,
+    566,
+    183,
+    286
+  ],
+  "captain": 411,
+  "vice": 115,
+  "expected_points": 146.3,
+  "transfers_in": [
+    566
+  ],
+  "transfers_out": [
+    449
+  ],
+  "transfer_hit": 0,
+  "names": {
+    "385": "Trafford",
+    "115": "De Cuyper",
+    "504": "Vuskovic",
+    "330": "Bogle",
+    "334": "Muharemovi\u0107",
+    "453": "Barnes",
+    "124": "Gro\u00df",
+    "366": "Wirtz",
+    "411": "Haaland",
+    "166": "N.Jackson",
+    "79": "Evanilson",
+    "572": "Tzolakis",
+    "566": "Silva",
+    "183": "Rudoni",
+    "286": "Belloumi"
+  }
+}
